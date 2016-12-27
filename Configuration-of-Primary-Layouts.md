@@ -6,11 +6,15 @@ The Primary Layouts available so far are:
 [NameWrapAroundImage](#namewraparoundimage)
 
 ## *ImageAboveName*
-This layout was originally developed to support corvettemods. It displays:
+This layout displays:
 * product image
 * product name
 * SKU number
-* price (either simple or superior)
+* price (either simple or su(perior)
+
+<img src="http://app.catalog-on-demand.com/images/linden_layouts/linden-image-over-prodname-simple-price.PNG" width="600">
+
+<img src="http://app.catalog-on-demand.com/images/linden_layouts/linden-image-over-prodname-superior-price.PNG" width="600">
 
 In order to support this layout, the variable.csv file must contain all of the parameter labels shown in this sample csv. The values (to the right of the comma) are the defaults.
 
