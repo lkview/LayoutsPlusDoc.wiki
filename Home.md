@@ -1,10 +1,7 @@
 # Introduction to LindenPlus
-The next generation of Linden Layouts will offer significantly more flexibility about placement and behavior of elements inside each Linden cell. There are numerous configurable parameters for each Linden Layout. There are also sub-layouts to configure certain elements inside the cell, such as prices.
+The next generation of Linden Layouts builds on the existing grid-based architecture of the Linden layout model. It offers much more flexibility with placement and behavior of elements inside each Linden cell. There are numerous configurable parameters for each Linden Layout. There are also sub-layouts to configure certain elements inside the cell, such as prices. Also, it is much faster to create new layouts.
 
-To use LindenPlus, you will need to:
-
-1. Create a configuration.
-1. Create and upload a parameter file
+To use LindenPlus, you will need to first create a configuration. Next you will create and upload a parameter file. You can edit either one at any time.
 
 ## I. Create a configuration that is LindenPlus-ready
 1. Select either the Linden Brochure or Linden Catalog
