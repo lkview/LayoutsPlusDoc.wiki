@@ -1,9 +1,25 @@
-# LindenPlus
-This is about parameterized Linden layouts. To use LindenPlus:
+# Introduction to LindenPlus
+The next generation of Linden Layouts will offer significantly more flexibility about placement and behavior of elements inside each Linden cell. There are numerous configurable parameters for each Linden Layout. There are also sub-layouts to configure certain elements inside the cell, such as prices.
 
-1. Select the plug-in called **LindenPlus**
-2. Create a csv per the specifications below
-3. Place the csv in the images/codvariables ftp folder
+To use LindenPlus, you will need to:
+
+1. Create a configuration.
+1. Create and upload a parameter file
+
+## I. Create a configuration that is LindenPlus-ready
+1. Select either the Linden Brochure or Linden Catalog
+1. Under Layout Options > Product:
+    1. Set up the grid as usual
+    1. Ignore the Layout Type setting (this will be overridden by LindenPlus)
+1. The settings under Layout Options > SKU table may or may not be used. See the documentation for the LindenPlus Primary Layout that you use.
+1. Under Miscellaneous > Plug-Ins, select the following:
+    1. Settings for LindenPlus
+    1. LindenPlus
+
+## II. Create and upload a LindenPlus parameter file
+
+1. Create a csv per the specifications below
+1. Place the csv in the images/codvariables ftp folder
 
 ## Naming convention for the csv file
 The naming convention is as follows:  
