@@ -1,5 +1,5 @@
-[Home](https://github.com/lkview/lindenplus-doc/wiki)
-[Primary Layouts] (../abc)
+[Home](https://github.com/lkview/lindenplus-doc/wiki)  
+[Primary Layouts] (../Primary-Layouts)
 * Image over name
 * Name wrap around image
 
