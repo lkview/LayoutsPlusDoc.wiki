@@ -1,4 +1,3 @@
-## Primary Layouts
 The following are the "Primary Layouts", which refer to the overall look of the product presentation. Within a Primary Layout, there is the ability to select and configure price presentation. 
 
 The Primary Layouts available so far are:
@@ -6,7 +5,7 @@ The Primary Layouts available so far are:
 [ImageAboveName](#imageabovename)  
 [NameWrapAroundImage](#namewraparoundimage)
 
-### *ImageAboveName*
+## *ImageAboveName*
 This layout was originally developed to support corvettemods. It displays:
 * product image
 * product name
@@ -87,7 +86,7 @@ The choices are:
 
 
 
-### *NameWrapAroundImage*
+## *NameWrapAroundImage*
 This layout displays:
 * product image
 * product name
