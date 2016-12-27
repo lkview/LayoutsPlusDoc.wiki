@@ -1,2 +1,2 @@
-Image Over Name  
+Image Above Name  
 Name Wrap Around Image
