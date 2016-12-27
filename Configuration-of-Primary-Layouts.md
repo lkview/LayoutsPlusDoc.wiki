@@ -10,11 +10,12 @@ This layout displays:
 * product image
 * product name
 * SKU number
-* price (either simple or su(perior)
+* price (either simple or superior)
 
+
+**Example #1: _Image Above Name_ with _simple_ price format**
 <img src="http://app.catalog-on-demand.com/images/linden_layouts/linden-image-over-prodname-simple-price.PNG" width="600">
 
-<img src="http://app.catalog-on-demand.com/images/linden_layouts/linden-image-over-prodname-superior-price.PNG" width="600">
 
 In order to support this layout, the variable.csv file must contain all of the parameter labels shown in this sample csv. The values (to the right of the comma) are the defaults.
 
@@ -96,4 +97,7 @@ This layout displays:
 * product name
 * SKU number
 * price (either simple or superior)
+
+**Example #2: _Name Wrap Around Image_ with _superior_ price format**
+<img src="http://app.catalog-on-demand.com/images/linden_layouts/linden-image-over-prodname-superior-price.PNG" width="600">
 
