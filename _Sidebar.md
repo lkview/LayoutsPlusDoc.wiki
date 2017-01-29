@@ -1,4 +1,4 @@
-* [Intro to LindenPlus](https://github.com/lkview/lindenplus-doc/wiki)  
+* [Intro to LayoutsPlus](https://github.com/lkview/LayoutsPlusDoc/wiki)  
 * [Primary Layouts] (../wiki/Configuration-of-Primary-Layouts)
     * [Image over name] (../wiki/Configuration-of-Primary-Layouts#imageabovename)
     * [Name wrap around image] (../wiki/Configuration-of-Primary-Layouts#namewraparoundimage)
