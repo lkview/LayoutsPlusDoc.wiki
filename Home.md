@@ -1,7 +1,7 @@
-# Introduction to LindenPlus
-The next generation of Linden Layouts builds on the existing grid-based architecture of the Linden layout model. It offers much more flexibility with placement and behavior of elements inside each Linden cell. There are numerous configurable parameters for each Linden Layout. There are also sub-layouts to configure certain elements inside the cell, such as prices. Also, it is much faster to create new layouts.
+# Introduction to LayoutsPlus
+The next generation of layouts builds on the new HTML-based layout functionality in Catalog-on-Demand. It is compatible with both the Ironwood (dynamic composition) and Linden (grid-based composition) models. The new model offers much more flexibility with placement and behavior of elements inside each layout. There are numerous configurable parameters for each layout. There are also sub-layouts to configure certain elements, such as prices or tables. Also, it is much faster to create new layouts.
 
-To use LindenPlus, you will need to first create a configuration. Next you will create and upload a parameter file. You can edit either one at any time.
+To use LayoutsPlus, you will need to first create a configuration. Next you will create and upload a parameter file. You can edit either one at any time.
 
 ## I. Create a configuration that is LindenPlus-ready
 1. Select either the Linden Brochure or Linden Catalog
