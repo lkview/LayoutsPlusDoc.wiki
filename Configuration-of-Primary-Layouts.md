@@ -1,9 +1,10 @@
-The following are the "Primary Layouts", which refer to the overall look of the product presentation. Within a Primary Layout, there is the ability to select and configure price presentation.
+The following are the "Primary Layouts", which refer to the overall look of the product presentation. Within a Primary Layout, there is the ability to select and configure SKU and price presentation.
 
 The Primary Layouts available so far are:
 
 [ImageAboveName](#imageabovename)  
-[NameWrapAroundImage](#namewraparoundimage)
+[NameWrapAroundImage](#namewraparoundimage)  
+[NameAboveImageOnLeft](#nameaboveimageonleft)
 
 ## *ImageAboveName*
 This layout displays:
@@ -115,6 +116,85 @@ This layout displays:
 * Product name, wrapped around the product image
 * SKU number
 * Price (either simple or superior)
+
+**Example #1: _Name Wrap Around Image_ with _superior_ price format**
+<img src="http://app.catalog-on-demand.com/images/linden_layouts/linden-prodname-wrap-image-superior-price.PNG" width="600">
+
+In order to support this layout, the variable.csv file must contain all of the parameter labels shown in this sample csv. The values (to the right of the comma) are the defaults.
+
+Sample csv:
+
+    ImageDesc_LType,NameWrapAroundImage
+    SKU_LType,A
+    MaxImageHeight,0.5
+    MaxImageWidth,1.4
+    NameLRMg,0.1
+    NameFontSize,9
+    NameLeading,10.8
+    SKUWidth,0.8
+    PriceWidth,0.8
+    SKUFontSize,9
+    PriceFontSize,9
+    Currency,$
+    SpaceCurrency,false
+    PriceFormat,#,###.##
+    PriceColor,FF0000
+    TextBeforeItemNum,Part #
+    FontFamily,HelveticaNeue
+    StyleProdName,none
+    StyleItemNumber,bold
+    StylePrice,simple
+
+
+
+**ImageDesc_LType** — The value must be set to _NameWrapAroundImage_
+
+**SKU_LType** — Same as _ImageAboveName_
+
+**MaxImageHeight** — Same as _ImageAboveName_
+
+**MaxImageWidth** — This is the maximum width of the product image in inches. (Default is 1.4)
+
+**NameLRMg** — Same as _ImageAboveName_
+
+**NameFontSize** — Same as _ImageAboveName_
+
+**NameLeading** — Same as _ImageAboveName_
+
+**SKUWidth** — Same as _ImageAboveName_
+
+**PriceWidth** — Same as _ImageAboveName_
+
+**SKUFontSize** — Same as _ImageAboveName_
+
+**PriceFontSize** — Same as _ImageAboveName_
+
+**Currency** — Same as _ImageAboveName_
+
+**SpaceCurrency** — Same as _ImageAboveName_
+
+**PriceFormat** — Same as _ImageAboveName_
+
+**PriceColor** — Same as _ImageAboveName_
+
+**TextBeforeItemNum** — Same as _ImageAboveName_
+
+**FontFamily** — Same as _ImageAboveName_
+
+**StyleProdName** — Same as _ImageAboveName_
+
+**StyleItemNumber** — Same as _ImageAboveName_
+
+**StylePrice** — Same as _ImageAboveName_
+
+**NumericCharWidth** —  Same as _ImageAboveName_
+
+
+## *NameAboveImageOnLeft*
+
+This layout displays:
+* Left side: Product name above the image
+* Right side: Description above the item info (or item table)
 
 **Example #1: _Name Wrap Around Image_ with _superior_ price format**
 <img src="http://app.catalog-on-demand.com/images/linden_layouts/linden-prodname-wrap-image-superior-price.PNG" width="600">
