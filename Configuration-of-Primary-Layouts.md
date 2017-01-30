@@ -29,6 +29,9 @@ Sample csv:
     NameLRMg,0.1
     NameFontSize,9
     NameLeading,10.8
+    DescFontSize,9
+    DescLeading,10.8
+    MaxDescHeight,1.0
     SKUWidth,0.8
     PriceWidth,0.8
     SKUFontSize,9
@@ -131,6 +134,9 @@ Sample csv:
     NameLRMg,0.1
     NameFontSize,9
     NameLeading,10.8
+    DescFontSize,9
+    DescLeading,10.8
+    MaxDescHeight,1.0
     SKUWidth,0.8
     PriceWidth,0.8
     SKUFontSize,9
@@ -193,38 +199,49 @@ Sample csv:
 ## *NameAboveImageOnLeft*
 
 This layout displays:
-* Left side: Product name above the image
-* Right side: Description above the item info (or item table)
+* *Left side:* Product name above the image
+* *Right side:* Description above either (a) the SKU/item info; or (b)&nbsp;a SKU table
 
 **Example #1: _Name Wrap Around Image_ with _superior_ price format**
-<img src="http://app.catalog-on-demand.com/images/linden_layouts/linden-prodname-wrap-image-superior-price.PNG" width="600">
+<img src="http://app.catalog-on-demand.com/images/linden_layouts/xyzlinden-prodname-wrap-image-superior-price.PNG" width="600">
 
 In order to support this layout, the variable.csv file must contain all of the parameter labels shown in this sample csv. The values (to the right of the comma) are the defaults.
 
 Sample csv:
 
-    ImageDesc_LType,NameWrapAroundImage
+    ImageDesc_LType,NameAboveImageOnLeft
+    LayoutWidth,7.3
+    FontFamily,HelveticaNeue
     SKU_LType,A
     MaxImageHeight,0.5
     MaxImageWidth,1.4
+    StyleProdName,none
     NameLRMg,0.1
     NameFontSize,9
     NameLeading,10.8
-    SKUWidth,0.8
-    PriceWidth,0.8
-    SKUFontSize,9
-    PriceFontSize,9
+    DescFontSize,9
+    DescLeading,10.8
+    MaxDescHeight,1.0
     Currency,$
     SpaceCurrency,false
     PriceFormat,#,###.##
     PriceColor,FF0000
+
+If you are displaying a single SKU (SKU_LType = a or b), you also need these parameters in your csv:
+
+    SKUWidth,0.8  
+    PriceWidth,0.8
+    SKUFontSize,9
+    PriceFontSize,9
     TextBeforeItemNum,Part #
-    FontFamily,HelveticaNeue
-    StyleProdName,none
     StyleItemNumber,bold
     StylePrice,simple
 
+If you are displaying a SKU table, you also need these parameters in your csv:
 
+    TableHeaderFontSize,8  
+    TableHeaderLeading,9  
+    TableDataFontSize,8  
 
 **ImageDesc_LType** — The value must be set to _NameWrapAroundImage_
 
