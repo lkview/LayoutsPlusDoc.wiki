@@ -1,5 +1,11 @@
 # Introduction to LayoutsPlus
-The next generation of layouts builds on the new HTML-based layout functionality in Catalog-on-Demand. It is compatible with both the Ironwood (dynamic composition) and Linden (grid-based composition) models. The new model offers much more flexibility with placement and behavior of elements inside each layout. There are numerous configurable parameters for each layout. There are also sub-layouts to configure certain elements, such as prices or tables. Also, it is much faster to create new layouts.
+The next generation of layouts builds on the new HTML-based layout functionality in Catalog-on-Demand. It offers the following advantages over the previous layout model:
+* Compatible with both composition models:
+ * Ironwood (dynamic composition)
+ * Linden (grid-based composition) 
+* More flexibility with placement and behavior of elements inside each layout via configurable parameters for each layout
+* Sub-layouts to configure certain elements, such as prices or tables
+* Faster to create new layouts.
 
 To use LayoutsPlus, you will need to first create a configuration. Next you will create and upload a parameter file. You can edit either one at any time.
 
