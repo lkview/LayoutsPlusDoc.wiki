@@ -90,9 +90,12 @@ Sample csv:
     DescLeading,10.8
     MaxDescHeight,1.0
 
-If you are displaying a SKU table, you also need these parameters in your csv:
+# Parameter definitions
 
-**ImageDesc_LType** — The value must be set to **ImageAboveName**.
+**ImageDesc_LType** — The options are:
+* [ImageAboveName](#imageabovename)
+* [NameWrapAroundImage](#namewraparoundimage)
+* [NameAboveImageOnLeft](#nameaboveimageonleft)
 
 **FontFamily** — The choices are:
 * HelveticaNeue
