@@ -2,7 +2,7 @@
 The next generation of layouts builds on the new HTML-based layout functionality in Catalog-on-Demand. It offers the following advantages over the previous layout model:
 * Compatible with both composition models:
  * Ironwood (dynamic composition)
- * Linden (grid-based composition) 
+ * Linden (grid-based composition)
 * More flexibility with placement and behavior of elements inside each layout via configurable parameters for each layout
 * Sub-layouts to configure certain elements, such as prices or tables
 * Faster to create new layouts.
@@ -23,12 +23,14 @@ Your next steps depend on whether you are going to use LayoutsPlus with Linden o
 
 ### Ironwood
 1. Select either Ironwood Brochure or Ironwood Catalog
-1. Under Layout Options > Product
-  1. to be written
-1. The settings under Layout Options > SKU table may or may not be used. See the documentation for the LayoutsPlus Primary Layout that you use.
-1. Under Miscellaneous > Plug-Ins, select the following:
-    1. Ironwood HTML
+1. The settings under **Layout Options > Product** will be ignored in favor of settings for LayoutsPlus.
+1. The settings under **Layout Options > SKU table** may or may not be used. See the documentation for the LayoutsPlus Primary Layout.
+1. Under **Miscellaneous > Plug-Ins**, select the following:
     1. LayoutsPlus
+    1. Also one of the following:
+      1. Ironwood HTML - One Col
+      1. Ironwood HTML - Two Col
+      1. Ironwood HTML - Three Col
 
 ## II. Create and upload a LayoutsPlus parameter file
 
@@ -50,4 +52,3 @@ The naming convention is as follows:
 
 For example,  
 **corvettemods-namewrap-variables.csv**
-
