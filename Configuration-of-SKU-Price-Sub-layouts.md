@@ -64,7 +64,7 @@ You need these parameters in your csv:
 **SpaceCurrency** — If there should be a space after the currency symbol and before the price, this value must be "yesspace". (Default is "nospace")
 
 **PriceFormat** — *Not yet available*. Default is #,###.##
-The choices are:
+The [choices](http://www.thefinancials.com/Default.aspx?SubSectionID=curformat) are:
 
     #,###.##
     #.###,##
@@ -74,6 +74,7 @@ The choices are:
     #,##,###.##
     #.###
     #,###.###
+
 
 **PriceColor** — Express as RGB hex. Default is FF0000
 
@@ -87,4 +88,3 @@ The choices are:
 * Simple — The symbol, left side of the price, and right side of the price are all the same size
 * Simple-bold —  Same as Simple, except the symbol and price (both left and right sides) are bolded
 * Superior — The symbol and the right side are half size, and top aligned
-
