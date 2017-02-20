@@ -6,6 +6,14 @@ The Primary Layouts available so far are:
 [NameWrapAroundImage](#namewraparoundimage)  
 [NameAndDescWrapAroundImage](#nameanddescwraparoundimage)  
 [NameAboveImageOnLeft](#nameaboveimageonleft)  
+[None](#none)
+
+## *None*
+Use this if you **do not** need the layout features of LayoutsPlus, but you **do** need the preliminary processing features of LayoutsPlus. For example, you would use this if you simply want the text replacement functionality. (note to myself... put a link in here)
+Sample csv:
+
+    ImageDesc_LType,None
+    ReplacementsDesc,cool stuff#$#hot stuff#$$#<h2>Product Description</h2>#$#
 
 ## *ImageAboveName*
 This layout displays:
@@ -154,4 +162,13 @@ Sample csv:
 
 **DescLeading** — The leading of the product description in points. This can be a decimal number. (Default is 10.8)
 
-**MaxDescHeight** — This is the maximum height of the product description in inches. If the text wraps beyond this height, it will be truncated with the ellipsis (...). (Default is 2.0). *Special note:* A value of -1 disables truncation.
+**MaxDescHeight** — This is the maximum height of the product description in inches. If the text wraps beyond this height, it will be truncated with the ellipsis (...). (Default is 2.0). *Special note:* A value of *NoMax* disables truncation.
+
+**ReplacementsDesc** — This allows text replacements in the product description. There is one row for each "find" and "replace" pair. Rows are separated by #$$#. The properties are separated by #$#. Here is an example:
+
+    ReplacementsDesc,widget#$#thing#$$#<h1>Product Features</h1>#$##$$#<h2>Product Description</h2>#$#
+This will result in the following:
+
+    "widget" is replaced by "thing"
+    "<h1>Product Features</h1>" is replaced by nothing (it is stripped out)
+    "<h2>Product Description</h2>" is replaced by nothing (it is stripped out)
