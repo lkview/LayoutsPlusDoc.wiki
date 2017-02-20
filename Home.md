@@ -27,24 +27,26 @@ Your next steps depend on whether you are going to use LayoutsPlus with Linden o
 1. The settings under **Layout Options > SKU table** may or may not be used. See the documentation for the LayoutsPlus Primary Layout.
 1. Under **Miscellaneous > Plug-Ins**, select the following:
     1. LayoutsPlus
-    1. Also one of the following:
+    1. Also one of the following: (see note below)
       1. Ironwood HTML - One Column
       1. Ironwood HTML - Two Column
       1. Ironwood HTML - Three Column
 
-## II. Create and upload a LayoutsPlus parameter file
+      **_Note:_** *If you have entered "None" for your primary layout, then only select the LayoutsPlus plug-in. Do not select any of the Ironwood HTML plug-ins.*
+
+## II. Create and upload a LayoutsPlus parameter csv file
 
 1. Create a csv per the specifications
 1. Place the csv in the images/codvariables ftp folder
 
-## Naming convention for the csv file
+### Naming convention for the csv file
 The naming convention is as follows:  
 **_account id_-variables.csv**
 
 For example,  
 **corvettemods-variables.csv**
 
-## Naming convention for the csv file if you need more than one
+### Naming convention for the csv file if you need more than one
 If you require additional csv files for the same customer, you need to specify a suffix. An example might be "namewrap".
 
 The naming convention is as follows:  
@@ -52,3 +54,15 @@ The naming convention is as follows:
 
 For example,  
 **corvettemods-namewrap-variables.csv**
+
+## III. Development tips
+
+### Use the HTML button in jobs manager
+Click this button to see the HTML that was used for the description for the first product in the render. When you are just getting started with using LayoutsPlus, this can be more useful than looking at the PDF.
+
+### Use the "HTML-only" feature when in Development
+Do you want instant feedback on exactly what the plug-in did?  
+
+Then use the HTML-only feature when you submit a job. Doing so allows you to instantly see the HTML in jobs manager, and does not submit a job to the publishing system. This gives you super-fast turnaround for testing parameter settings. To use the feature, enter the following before the Job ID when you submit a job: _5ty83bvx_  
+
+(Note: use a text expander to enter this (I used *rnn*))
