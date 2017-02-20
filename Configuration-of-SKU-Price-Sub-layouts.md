@@ -63,9 +63,8 @@ You need these parameters in your csv:
     TableHeaderFontSize,8  
     TableHeaderLeading,9  
     TableDataFontSize,8  
-    CustomTable,
+    CustomTable,Widget No.#$#_ItemNum#$#25#$#left#$#FFFF00#$#FFFFFF#$$#Colour#$#Color#$#50#$#left#$#000000#$#FFFFFF#$$#Biomass#$#Weight#$#25#$#center#$#00ffff#$#FFFFFF
     AdditionalAttrMap,pprofit_sale#$#_Sale#$$#xyz#$#_xyz
-```
 
 
 # Reference for all sub-layouts
