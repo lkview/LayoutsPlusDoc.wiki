@@ -1,4 +1,4 @@
-# Layout "A"
+# Sub-layout "A"
 Features:
 * SKU number on the left
 * Price on the right
@@ -21,7 +21,7 @@ You need these parameters in your csv:
     StyleItemNumber,bold
     StylePrice,simple
 
-# Layout "B"
+# Sub-layout "B"
 Features:
 * Shopping cart icon on the left — linked to the corresponding product page on the e-commerce site
 * SKU number in the middle
@@ -35,7 +35,7 @@ You need these parameters in your csv:
     SKU_LType,B
     Other parameters are the same as Layout A
 
-# Layout "Table"
+# Sub-layout "Table"
 Features:
 * SKU table, one row per SKU
 * Uses column hide/show settings from the configuration
@@ -48,7 +48,7 @@ You need these parameters in your csv:
     TableHeaderLeading,9  
     TableDataFontSize,8  
 
-# Layout "Table-A"
+# Sub-layout "Table-A"
 Features:
 * SKU table, one row per SKU
 * Control font color and background color per data cells
