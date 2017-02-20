@@ -38,8 +38,8 @@ You need these parameters in your csv:
 # Layout "Table"
 Features:
 * SKU table, one row per SKU
-* Uses column hide/show settings
-* Uses column sizing settings
+* Uses column hide/show settings from the configuration
+* Uses column size settings from the configuration
 
 You need these parameters in your csv:
 
@@ -48,7 +48,7 @@ You need these parameters in your csv:
     TableHeaderLeading,9  
     TableDataFontSize,8  
 
-# Layout "CustomTable_v1"
+# Layout "Table-A"
 Features:
 * SKU table, one row per SKU
 * Control font color and background color per data cells
