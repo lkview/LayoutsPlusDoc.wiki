@@ -15,10 +15,10 @@ Your next steps depend on whether you are going to use LayoutsPlus with Linden o
 1. Select either Linden Brochure or Linden Catalog
 1. Under Layout Options > Product:
     1. Set up the grid as usual
-    1. Ignore the Layout Type setting (this will be overridden by LindenPlus)
+    1. Ignore the Layout Type setting (this will be overridden by LayoutsPlus)
 1. The settings under Layout Options > SKU table may or may not be used. See the documentation for the LayoutsPlus Primary Layout that you use.
 1. Under Miscellaneous > Plug-Ins, select the following:
-    1. Settings for LindenPlus
+    1. Linden with LayoutsPlus
     1. LayoutsPlus
 
 ### Ironwood
