@@ -8,13 +8,6 @@ The Primary Layouts available so far are:
 [NameAboveImageOnLeft](#nameaboveimageonleft)  
 [None](#none)
 
-## *None*
-Use this if you **do not** need the layout features of LayoutsPlus, but you **do** need the preliminary processing features of LayoutsPlus. For example, you would use this if you simply want the text replacement functionality. (note to myself... put a link in here)
-Sample csv:
-
-    ImageDesc_LType,None
-    ReplacementsDesc,cool stuff#$#hot stuff#$$#<h2>Product Description</h2>#$#
-
 ## *ImageAboveName*
 This layout displays:
 * product image
@@ -118,6 +111,14 @@ Sample csv:
     DescFontSize,9
     DescLeading,10.8
     MaxDescHeight,1.0
+
+## *None*
+Use this if you **do not** need the layout features of LayoutsPlus, but you **do** need the preliminary processing features of LayoutsPlus. For example, you would use this if you simply want the text replacement functionality. (note to myself... put a link in here)
+Sample csv:
+
+    ImageDesc_LType,None
+    ReplacementsDesc,cool stuff#$#hot stuff#$$#<h2>Product Description</h2>#$#
+
 
 # Parameter definitions
 
