@@ -113,7 +113,7 @@ Sample csv:
     MaxDescHeight,1.0
 
 ## *None*
-Use this if you **do not** need the layout features of LayoutsPlus, but you **do** need the preliminary processing features of LayoutsPlus. For example, you would use this if you simply want the text replacement functionality. (note to myself... put a link in here)
+Use this if you **do not** need the layout features of LayoutsPlus, but you **do** need the preliminary processing features of LayoutsPlus. For example, you would use this if you simply want the [text replacement functionality](#replacementsdesc).
 Sample csv:
 
     ImageDesc_LType,None
