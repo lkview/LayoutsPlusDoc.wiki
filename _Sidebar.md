@@ -4,6 +4,7 @@
     * [Name wrap around image] (../wiki/Configuration-of-Primary-Layouts#namewraparoundimage)
     * [Name and description wrap around image](../wiki/Configuration-of-Primary-Layouts#nameanddescwraparoundimage)
     * [Name above image on left](../wiki/Configuration-of-Primary-Layouts#nameaboveimageonleft)
+    * [None](../Configuration-of-Primary-Layouts#none)
 * [SKU / Price Sub-layouts](../wiki/Configuration-of-SKU-Price-Sub-layouts)
     * [Sub-layout "A"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-a)
     * [Sub-layout "B"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-b)
