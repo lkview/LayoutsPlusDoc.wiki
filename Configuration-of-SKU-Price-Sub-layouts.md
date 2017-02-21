@@ -76,12 +76,6 @@ You need these parameters in your csv:
 
 # Parameter definitions for all sub-layouts
 
-#### ImageDesc_LType
-
-
-
-# Reference for all sub-layouts
-
 #### SKUWidth
 The width of the box containing the SKU number, in inches. The SKU number is left-aligned. (Default is 0.8)
 

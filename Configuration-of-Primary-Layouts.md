@@ -60,8 +60,7 @@ In order to support this layout, the variable.csv file must contain all of the p
 ## *NameAndDescWrapAroundImage*
 This layout displays:
 * Product name and description, wrapped around the product image
-* SKU number
-* Price (either simple or superior)
+* Any of the sub-layouts will appear below the description
 
 **Example #1: _Name and description wrap Around image_ with _Table-A_ sub-layout**
 <img src="http://app.catalog-on-demand.com/images/layoutsplus/NameAndDescWrapAroundImage-table.PNG" width="600">
