@@ -63,8 +63,8 @@ This layout displays:
 * SKU number
 * Price (either simple or superior)
 
-**Example #1: _Name Wrap Around Image_ with _superior_ price format**
-<img src="xhttp://app.catalog-on-demand.com/images/linden_layouts/linden-prodname-wrap-image-superior-price.PNG" width="600">
+**Example #1: _Name and description wrap Around image_ with _Table-A_ sub-layout**
+<img src="http://app.catalog-on-demand.com/images/layoutsplus/NameAndDescWrapAroundImage-table.PNG" width="600">
 
 In order to support this layout, the variable.csv file must contain all of the parameter labels shown below. The values (to the right of the comma) are the defaults.
 
