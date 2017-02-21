@@ -136,17 +136,17 @@ This specifies the properties of the table. There is one row for each table colu
 ```
     CustomTable,Part No.#$#_ItemNum#$#25#$#left#$#FFFF00#$#FFFFFF#$$#Colour#$#Color#$#50#$#left#$#000000#$#FFFFFF#$$#Biomass#$#Weight#$#25#$#center#$#00ffff#$#FFFFFF
 ```
-**1. Column label — **The label that will appear for that column in the table header.  
-**2. Attribute name — **The name of the attribute as it comes from the database.  
-**3. Column width — **The percentage width of the column. The percentages for all columns must add up to 100.  
-**4. Data cell alignment — **The alignment of the data cell. Must be *left*, *right*, or *center*.   
-**5. Data cell font color — **The RGB hex value of the color of the font that appears in the data cell.  
-**6. Data cell background color — **The RGB hex value of the color of the background of the data cell.  
+1. **Column label** — The label that will appear for that column in the table header.  
+1. **Attribute name** — The name of the attribute as it comes from the database.  
+1. **Column width** — The percentage width of the column. The percentages for all columns must add up to 100.  
+1. **Data cell alignment** — The alignment of the data cell. Must be *left*, *right*, or *center*.   
+1. **Data cell font color** — The RGB hex value of the color of the font that appears in the data cell.  
+1. **Data cell background color** — The RGB hex value of the color of the background of the data cell.  
 
 #### AdditionalAttrMap
 (not yet implemented) This is to convert "additional attributes" (which come from FJF files) into regular item attributes so that they can be used in the HTML table. This value consists of rows of two values. Each row requires:  
-**1. Additional attribute name — **e.g., ```pprofit_sale```  
-**2. Regular attribute name — **e.g., ```_Sale```  
+1. **Additional attribute name** — e.g., ```pprofit_sale```  
+1. **Regular attribute name** — e.g., ```_Sale```  
 
 Rows are separated by #$$#. The values are separated by #$#. An example value is:
 
