@@ -6,6 +6,7 @@ The Primary Layouts available so far are:
 [NameWrapAroundImage](#namewraparoundimage)  
 [NameAndDescWrapAroundImage](#nameanddescwraparoundimage)  
 [NameAboveImageOnLeft](#nameaboveimageonleft)  
+[AdditionalImagesPlusText](#additionalimagesplustext)
 [None](#none)
 
 ## *ImageAboveName*
@@ -110,6 +111,41 @@ Sample csv:
     DescFontSize,9
     DescLeading,10.8
     MaxDescHeight,1.0
+
+## AdditionalImagesPlusText
+
+This layout displays:
+* *Top left:* Product image
+* *Top right:*
+  * Product name above
+  * Bullets below —  split evenly into two columns
+* *Middle:* Header and additional images, if more than one image exists for that product.
+  * The header and the space allocated to the images is suppressed if there are no images other than the main product image.
+  * Parameter to set number of images (see below)
+* *Bottom:* Text from a specified attribute field. If the field does not exist or is null, the header and text are suppressed.
+
+**Example #1: _abc_**
+<img src="http://app.catalog-on-demand.com/images/layoutsplus/AdditionalImagesPlusText.PNG" width="600">
+
+In order to support this layout, the variable.csv file must contain all of the parameter labels shown in this sample csv. The values (to the right of the comma) are the defaults.
+
+Sample csv:
+
+    ImageDesc_LType,AdditionalImagesPlusText
+    LayoutWidth,7.3
+    FontFamily,HelveticaNeue
+    MaxImageHeight,0.5
+    MaxImageWidth,1.4
+    StyleProdName,none
+    NameLRMg,0.1
+    NameFontSize,9
+    NameLeading,10.8
+    DescFontSize,9
+    DescLeading,10.8
+    MaxDescHeight,1.0
+    ... more to be written
+
+
 
 ## *None*
 Use this if you **do not** need the layout features of LayoutsPlus, but you **do** need the preliminary processing features of LayoutsPlus. For example, you would use this if you simply want the [text replacement functionality](#replacementsdesc).

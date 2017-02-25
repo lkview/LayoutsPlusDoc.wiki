@@ -31,6 +31,7 @@ Your next steps depend on whether you are going to use LayoutsPlus with Linden o
       1. Ironwood HTML - One Column
       1. Ironwood HTML - Two Column
       1. Ironwood HTML - Three Column
+    1. Select all images per product (only required if you require multiple images per product)
 
       **_Note:_** *If you have entered "None" for your primary layout, then select only the LayoutsPlus plug-in. Do not select any of the Ironwood HTML plug-ins.*
 
