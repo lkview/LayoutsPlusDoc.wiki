@@ -68,6 +68,7 @@ This layout displays:
 
 In order to support this layout, the variable.csv file must contain all of the parameter labels shown below. The values (to the right of the comma) are the defaults.
 
+    ImageDesc_LType,NameAndDescWrapAroundImage
     FontFamily,HelveticaNeue
     StyleProdName,none
     MaxImageHeight,0.5
