@@ -66,7 +66,7 @@ Features:
 
 You need these parameters in your csv:
 ```
-    SKU_LType,CustomTable_v1
+    SKU_LType,Table-A  
     TableHeaderFontSize,8  
     TableHeaderLeading,9  
     TableDataFontSize,8  
