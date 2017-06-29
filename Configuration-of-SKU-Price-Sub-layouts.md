@@ -74,6 +74,46 @@ You need these parameters in your csv:
     AdditionalAttrMap,pprofit_sale#$#_Sale#$$#xyz#$#_xyz
 ```
 
+# Sub-layout "Table-B"
+Table-B handles both variable columns and specified columns.
+
+In theory, Table-B should work for anything currently handled by "Table" and "Table-A". However, much more testing is required before we know if that is true.
+
+Features:
+* SKU table, one row per SKU
+* Control header font size & leading
+* Control top & bottom margin
+* Control left & right indentation
+* Enable alternate row shading
+* Enable bottom border on data row (not intended to be used with row shading)
+* For variable columns, it works the same as "Table":
+  * Control data font size
+  * Uses column hide/show settings from the configuration
+  * Uses column size settings from the configuration
+
+* For specified columns, it works similarly, but not the same as "Table-A":
+  * Control font color and background color per data cells
+  * Control absolute column width (not relative column width)
+  * Control alignment
+  * Control left margin and right margin
+
+You need these parameters in your csv:
+```
+    SKU_LType,Table-B
+    SKUWidth,1.0
+    TableHeaderFontSize,10
+    TableHeaderLeading,11.5
+    TableDataFontSize,10
+    TableTopMargin,0.15
+    TableBottomMargin,0.5
+    TableLeftIndent,0.0
+    TableRightIndent,0.0
+    TableApplyRowShading,true
+    TableRowBottomBorder,None
+    CustomTable,Test Price#$#Base Price#$#0.65#$#0.0#$#0.1#$#right#$#FF0000#$#D4FE3E#$$#
+```
+
+
 # Parameter definitions for all sub-layouts
 
 #### SKUWidth
@@ -125,7 +165,31 @@ The choices are:
 * Simple-bold —  Same as Simple, except the symbol and price (both left and right sides) are bolded
 * Superior — The symbol and the right side are half size, and top aligned
 
-#### CustomTable
+#### TableTopMargin
+Enter a decimal number. 0.0 is ok
+The units are inches.
+
+#### TableBottomMargin,0.5
+Enter a decimal number. 0.0 is ok
+The units are inches.
+
+#### TableLeftIndent,0.0
+Enter a decimal number. 0.0 is ok
+The units are inches.
+
+#### TableRightIndent,0.0
+Enter a decimal number. 0.0 is ok
+The units are inches.
+
+#### TableApplyRowShading,true
+Must enter either true or false (lower case required!). The color is taken from the color palette of the configuration.
+
+#### TableRowBottomBorder,None
+Must enter either none (case insensitive) or a decimal number (e.g., 0.5). The units are points.
+
+
+
+#### CustomTable (Table-A)
 This specifies the properties of the table. There is one row for each table column. Rows are separated by #$$#. The properties are separated by #$#. Here is an example:
 ```
     CustomTable,Part No.#$#_ItemNum#$#25#$#left#$#FFFF00#$#FFFFFF#$$#Colour#$#Color#$#50#$#left#$#000000#$#FFFFFF#$$#Biomass#$#Weight#$#25#$#center#$#00ffff#$#FFFFFF
@@ -133,6 +197,20 @@ This specifies the properties of the table. There is one row for each table colu
 1. **Column label** — The label that will appear for that column in the table header.  
 1. **Attribute name** — The name of the attribute as it comes from the database.  
 1. **Column width** — The percentage width of the column. The percentages for all columns must add up to 100.  
+1. **Data cell alignment** — The alignment of the data cell. Must be *left*, *right*, or *center*.   
+1. **Data cell font color** — The RGB hex value of the color of the font that appears in the data cell.  
+1. **Data cell background color** — The RGB hex value of the color of the background of the data cell.  
+
+#### CustomTable (Table-B)
+The CustomTable attribute is only for the specified columns.  There is one row for each table column. Rows are separated by #$$#. The properties are separated by #$#. Here is an example:
+```
+    CustomTable,Test Price#$#Base Price#$#0.65#$#0.0#$#0.1#$#right#$#FF0000#$#D4FE3E#$$#
+```
+1. **Column label** — The label that will appear for that column in the table header.  
+1. **Attribute name** — The name of the attribute as it comes from the database.  
+1. **Column width** — The width of the column in inches.
+1. **Column left margin** — The left margin of the column in inches.  
+1. **Column right margin** — The right margin of the column in inches.  
 1. **Data cell alignment** — The alignment of the data cell. Must be *left*, *right*, or *center*.   
 1. **Data cell font color** — The RGB hex value of the color of the font that appears in the data cell.  
 1. **Data cell background color** — The RGB hex value of the color of the background of the data cell.  
