@@ -166,25 +166,25 @@ The choices are:
 * Superior — The symbol and the right side are half size, and top aligned
 
 #### TableTopMargin
-Enter a decimal number. 0.0 is ok
+Enter a decimal number (e.g., 1.0). 0.0 is ok
 The units are inches.
 
-#### TableBottomMargin,0.5
-Enter a decimal number. 0.0 is ok
+#### TableBottomMargin
+Enter a decimal number (e.g., 0.5). 0.0 is ok
 The units are inches.
 
-#### TableLeftIndent,0.0
-Enter a decimal number. 0.0 is ok
+#### TableLeftIndent
+Enter a decimal number (e.g., 1.0). 0.0 is ok
 The units are inches.
 
-#### TableRightIndent,0.0
-Enter a decimal number. 0.0 is ok
+#### TableRightIndent
+Enter a decimal number (e.g., 1.0). 0.0 is ok
 The units are inches.
 
-#### TableApplyRowShading,true
+#### TableApplyRowShading
 Must enter either true or false (lower case required!). The color is taken from the color palette of the configuration.
 
-#### TableRowBottomBorder,None
+#### TableRowBottomBorder
 Must enter either none (case insensitive) or a decimal number (e.g., 0.5). The units are points.
 
 
