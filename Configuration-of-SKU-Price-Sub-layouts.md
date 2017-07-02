@@ -110,7 +110,7 @@ You need these parameters in your csv:
     TableRightIndent,0.0
     TableApplyRowShading,true
     TableRowBottomBorder,None
-    CustomTable,Test Price#$#Base Price#$#0.65#$#0.0#$#0.1#$#right#$#FF0000#$#D4FE3E#$$#
+    CustomTable,Test Price#$#Base Price#$#0.65#$#0.0#$#0.1#$#right#$#FF0000#$#none#$$#
 ```
 
 
@@ -182,10 +182,10 @@ Enter a decimal number (e.g., 1.0). 0.0 is ok
 The units are inches.
 
 #### TableApplyRowShading
-Must enter either true or false (lower case required!). The color is taken from the color palette of the configuration.
+Must enter either _true_ or _false_ (lower case required!). The color is taken from the color palette of the configuration.
 
 #### TableRowBottomBorder
-Must enter either none (case insensitive) or a decimal number (e.g., 0.5). The units are points.
+Must enter either _none_ (case insensitive) or a decimal number (e.g., 0.5). The units are points.
 
 
 
@@ -213,7 +213,7 @@ The CustomTable attribute is only for the specified columns.  There is one row f
 1. **Column right margin** — The right margin of the column in inches.  
 1. **Data cell alignment** — The alignment of the data cell. Must be *left*, *right*, or *center*.   
 1. **Data cell font color** — The RGB hex value of the color of the font that appears in the data cell.  
-1. **Data cell background color** — The RGB hex value of the color of the background of the data cell.  
+1. **Data cell background color** — The RGB hex value of the color of the background of the data cell. Enter _none_ for no background color.
 
 #### AdditionalAttrMap
 (not yet implemented) This is to convert "additional attributes" (which come from FJF files) into regular item attributes so that they can be used in the HTML table. This value consists of rows of two values. Each row requires:  
