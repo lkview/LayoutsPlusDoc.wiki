@@ -51,7 +51,7 @@ You need these parameters in your csv:
     TableHeaderLeading,9  
     TableDataFontSize,8  
 
-# Sub-layout "Table-A"
+# Sub-layout "Table-A" (legacy only - use Table-B)
 Features:
 * SKU table, one row per SKU
 * Control font color and background color per data cells
@@ -77,15 +77,16 @@ You need these parameters in your csv:
 # Sub-layout "Table-B"
 Table-B handles both variable columns and specified columns.
 
-In theory, Table-B should work for anything currently handled by "Table" and "Table-A". However, much more testing is required before we know if that is true.
+Table-B should work for anything currently handled by "Table" and "Table-A". However, more testing is required before we know if that is true.
 
 Features:
 * SKU table, one row per SKU
 * Control header font size & leading
 * Control top & bottom margin
 * Control left & right indentation
-* Enable alternate row shading
-* Enable bottom border on data row (not intended to be used with row shading)
+* Alternate row shading (optional)
+* Bottom border on data row (optional) (not intended to be used with row shading)
+* Option to suppress the table header (such as for Ingram Micro catalog)
 * For variable columns, it works the same as "Table":
   * Control data font size
   * Uses column hide/show settings from the configuration
@@ -110,6 +111,7 @@ You need these parameters in your csv:
     TableRightIndent,0.0
     TableApplyRowShading,true
     TableRowBottomBorder,None
+    TableVariableColumns,false
     CustomTable,Test Price#$#Base Price#$#0.65#$#0.0#$#0.1#$#right#$#FF0000#$#none#$$#
 ```
 
@@ -187,7 +189,8 @@ Must enter either _true_ or _false_ (lower case required!). The color is taken f
 #### TableRowBottomBorder
 Must enter either _none_ (case insensitive) or a decimal number (e.g., 0.5). The units are points.
 
-
+#### TableVariableColumns
+Set to false if there are no variable columns in the table. Default is true.
 
 #### CustomTable (Table-A)
 This specifies the properties of the table. There is one row for each table column. Rows are separated by #$$#. The properties are separated by #$#. Here is an example:
