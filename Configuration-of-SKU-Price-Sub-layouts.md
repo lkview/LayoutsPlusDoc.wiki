@@ -87,6 +87,7 @@ Features:
 * Alternate row shading (optional)
 * Bottom border on data row (optional) (not intended to be used with row shading)
 * Option to suppress the table header (such as for Ingram Micro catalog)
+* Option to suppress the SKU number
 * For variable columns, it works the same as "Table":
   * Control data font size
   * Uses column hide/show settings from the configuration
@@ -101,7 +102,6 @@ Features:
 You need these parameters in your csv:
 ```
     SKU_LType,Table-B
-    SKUWidth,1.0
     TableHeaderFontSize,10
     TableHeaderLeading,11.5
     TableDataFontSize,10
@@ -112,6 +112,7 @@ You need these parameters in your csv:
     TableApplyRowShading,true
     TableRowBottomBorder,None
     TableVariableColumns,false
+    HideSKUNumber,false
     CustomTable,Test Price#$#Base Price#$#0.65#$#0.0#$#0.1#$#right#$#FF0000#$#none#$$#
 ```
 
@@ -192,7 +193,10 @@ Must enter either _none_ (case insensitive) or a decimal number (e.g., 0.5). The
 #### TableVariableColumns
 Set to false if there are no variable columns in the table. Default is true.
 
-#### CustomTable (Table-A)
+#### TableHideSKUNumber
+Set to true to suppress the SKU number from the variable columns. Default is false.
+
+#### CustomTable (Table-A) (retired)
 This specifies the properties of the table. There is one row for each table column. Rows are separated by #$$#. The properties are separated by #$#. Here is an example:
 ```
     CustomTable,Part No.#$#_ItemNum#$#25#$#left#$#FFFF00#$#FFFFFF#$$#Colour#$#Color#$#50#$#left#$#000000#$#FFFFFF#$$#Biomass#$#Weight#$#25#$#center#$#00ffff#$#FFFFFF
