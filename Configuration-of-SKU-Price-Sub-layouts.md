@@ -204,7 +204,7 @@ This specifies the properties of the table. There is one row for each table colu
 1. **Column label** — The label that will appear for that column in the table header.  
 1. **Attribute name** — The name of the attribute as it comes from the database.  
 1. **Column width** — The percentage width of the column. The percentages for all columns must add up to 100.  
-1. **Data cell alignment** — The alignment of the data cell. Must be *left*, *right*, or *center*.   
+1. **Data cell alignment** — The alignment of the data cell. Must be *left*, *right*, or *center*.  
 1. **Data cell font color** — The RGB hex value of the color of the font that appears in the data cell.  
 1. **Data cell background color** — The RGB hex value of the color of the background of the data cell.  
 
@@ -218,7 +218,7 @@ The CustomTable attribute is only for the specified columns.  There is one row f
 1. **Column width** — The width of the column in inches.
 1. **Column left margin** — The left margin of the column in inches.  
 1. **Column right margin** — The right margin of the column in inches.  
-1. **Data cell alignment** — The alignment of the data cell. Must be *left*, *right*, or *center*.   
+1. **Data cell alignment** — The alignment of the data cell. Must be *left*, *right*, or *center*. NOTE: If the header alignment needs to be different than the data alignment (such as for price columns), then enter both alignment values, separated by the hyphen (e.g., center-right).
 1. **Data cell font color** — The RGB hex value of the color of the font that appears in the data cell.  
 1. **Data cell background color** — The RGB hex value of the color of the background of the data cell. Enter _none_ for no background color.
 
