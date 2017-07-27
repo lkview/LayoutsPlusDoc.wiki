@@ -7,6 +7,7 @@
     * [None](../wiki/Configuration-of-Primary-Layouts#none)
     * [_Parameter Definitions_](../wiki/Configuration-of-Primary-Layouts#parameter-definitions)
 * [SKU / Price Sub-layouts](../wiki/Configuration-of-SKU-Price-Sub-layouts)
+    * [Sub-layout "None"](../wiki/Configuration-of-SKU-Price-Sub-layouts#none)
     * [Sub-layout "A"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-a)
     * [Sub-layout "B"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-b)
     * [Sub-layout "Table"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-table)
