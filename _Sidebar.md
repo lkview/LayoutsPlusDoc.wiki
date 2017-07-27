@@ -12,5 +12,6 @@
     * [Sub-layout "B"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-b)
     * [Sub-layout "Table"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-table)
     * [Sub-layout "Table-A"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-table-a)
+    * [Sub-layout "Table-B"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-table-b)
     * [_Parameter Definitions_](../wiki/Configuration-of-SKU-Price-Sub-layouts#parameter-definitions-for-all-sub-layouts)
 * [Price Sub-Sub-Layouts](../wiki/Price-Sub-Sub-Layouts)
