@@ -1,3 +1,11 @@
+# None
+Set SKU_LType to None if you do not want any SKU-level info to appear below the product level information.
+If you do not have SKU_LType in your csv, its value defaults to None.
+If you want to explicitly set this parameter, you need the following in your csv:
+
+    SKU_LType,None
+
+
 # Sub-layout "A"
 Features:
 * SKU number on the left
