@@ -96,6 +96,7 @@ Features:
 * Bottom border on data row (optional) (not intended to be used with row shading)
 * Option to suppress the table header (such as for Ingram Micro catalog)
 * Option to suppress the SKU number
+* Support for item images
 * For variable columns, it works the same as "Table":
   * Control data font size
   * Uses column hide/show settings from the configuration
@@ -121,6 +122,9 @@ You need these parameters in your csv:
     TableRowBottomBorder,None
     TableVariableColumns,false
     HideSKUNumber,false
+    ShowItemImage,false
+    MaxItemImageHeight,0.5
+    MaxItemImageWidth,0.5
     CustomTable,Test Price#$#Base Price#$#0.65#$#0.0#$#0.1#$#right#$#FF0000#$#none#$$#
 ```
 
@@ -203,6 +207,20 @@ Set to false if there are no variable columns in the table. Default is true.
 
 #### TableHideSKUNumber
 Set to true to suppress the SKU number from the variable columns. Default is false.
+
+#### ShowItemImage,false
+Set to true to display the item image as one of the variable columns. Default is false. This setting has no effect if there is no item image. Notes:
+* The name of the attribute is fixed at "img99". By default, this is what will appear in the table header for the image column.
+* As with any other attribute label, you can change this in your configuration. Go to Layout Options > SKU Table > Column Setup. Set the Column width as "Fixed". Enter a Column width that is the same as (or larger than) MaxItemImageWidth.
+* If you do not want any heading at all for the image in your item table, enter ```&nbsp;``` in the Substitution field.
+
+#### MaxItemImageHeight,0.5
+Enter a decimal number greater than 0.1 (e.g., 0.5).
+The units are inches. The resolution is 150 dpi for non press-ready publications; 300 dpi for press-ready.
+
+#### MaxItemImageWidth,0.5
+Enter a decimal number greater than 0.1 (e.g., 0.5).
+The units are inches. The resolution is 150 dpi for non press-ready publications; 300 dpi for press-ready.
 
 #### CustomTable (Table-A) (retired)
 This specifies the properties of the table. There is one row for each table column. Rows are separated by #$$#. The properties are separated by #$#. Here is an example:
