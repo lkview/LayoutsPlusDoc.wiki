@@ -97,6 +97,7 @@ Features:
 * Option to suppress the table header (such as for Ingram Micro catalog)
 * Option to suppress the SKU number
 * Support for item images
+* Support for price formatting and currency symbol
 * For variable columns, it works the same as "Table":
   * Control data font size
   * Uses column hide/show settings from the configuration
@@ -135,36 +136,45 @@ You need these parameters in your csv:
 The width of the box containing the SKU number, in inches. The SKU number is left-aligned. (Default is 0.8)
 
 #### PriceWidth
-The width of the box containing the price, in inches. The price is right-aligned. (Default is 0.8)
+The width of the box containing the price, in inches. The price is right-aligned. (Default is 0.8) (This applies to stand-alone prices only - not prices in tables.)
 
 #### SKUFontSize
-Font size of the SKU number. (Default is 9)
+Font size of the SKU number. (Default is 9) (This applies to stand-alone prices only - not prices in tables.)
 
 #### PriceFontSize
-Font size of the price. (Default is 9)
+Font size of the price. (Default is 9) (This applies to stand-alone prices only - not prices in tables.)
 
 #### Currency
 Currency symbol (Default is $)
 
 #### SpaceCurrency
-If there should be a space after the currency symbol and before the price, this value must be "yesspace". (Default is "nospace")
+If there should be a space after the currency symbol and before the price, this value must be true. (Default is false)
 
 #### PriceFormat
-*Not yet available*. Default is #,###.##
+Default is "#,###.##"
+**IMPORTANT: Be sure to put quotes around the desired format string.** This is necessary because the format string contains commas, which are delimiters in a CSV file.
 The [choices](http://www.thefinancials.com/Default.aspx?SubSectionID=curformat) are:
 
-    #,###.##
-    #.###,##
-    # ###.##
-    # ###,##
-    #'###.##
-    #,##,###.##
-    #.###
-    #,###.###
-
+    "#,###.##"
+    "#.###,##"
+    "# ###.##"
+    "# ###,##"
+    "#'###.##"
+    "#,##,###.##"
+    "#.###"
+    "#,###.###"
 
 #### PriceColor
-Express as RGB hex. Default is FF0000
+Express as RGB hex. Default is FF0000. (This applies to stand-alone prices only - not prices in tables.)
+
+#### PriceLabel
+The label of the price column that appears in the table header. The default for this value is false. This means that built-in price processing will kick in if this value is not set. If this value is set, then an item attribute is created from the price, and the built-in price is set to null. (This applies to tables only. There is no label for stand-alone prices.) The following is an example of settings if you want a price attribute to be generated:
+```
+PriceLabel,Preis
+Currency,€
+SpaceCurrency,false
+PriceFormat,"#.###,##"
+```
 
 #### TextBeforeItemNum
 Any text you want to appear before the item number (SKU number), such as _Part #_. Default is null.
