@@ -8,7 +8,7 @@ The Category Styles available so far are:
 The Category Styles in progress are:  
 - [General-B (based on _3mib_)](#general-b)
 
-## General-A
+## General-A (based on _safetyskills_)
 This Category Style offers the following features:
 - Overall
   - Font family selection (same choices as for LayoutsPlus)
@@ -26,9 +26,85 @@ This Category Style offers the following features:
     - Outside margin (header is aligned to outside of left & right pages)
     - Margin below
 - Levels 2-4 — These specifications are separate for each level (Levels 2, 3 & 4):
-  - Font Size
-  - Leading
+  - Margin above
+  - Font size & leading
   - Text color
-  - Continued text content` (to follow the subcategory name)
+  - Continued text content (e.g., "...continued")
   - Continued text font size
-  -
+  - Continued text color
+
+**General-A Category Style**
+<img src="http://app.catalog-on-demand.com/images/layoutsplus-images/general-a-example.PNG" width="600">
+
+In order to support all four levels of the General-A category style, the categories.csv file must contain all of the parameter labels shown in this sample csv. The values (to the right of the comma) are the defaults.
+```
+LType,Generic-A
+FontFamily,HelveticaNeue
+
+// Page header image
+PageHeaderImageLeft,http://app.catalog-on-demand.com/images/misc/safetyskills_left-header-150dpi.jpg
+PageHeaderImageRight,http://app.catalog-on-demand.com/images/misc/safetyskills_right-header_150dpi.jpg
+
+// category header (Level 1 category)
+CategoryFontSize_L1,14.0
+CategoryLeading_L1,12.0
+CategoryTextColor_L1,FFFFFF
+CategoryBackFillHeight_L1,0.25
+CategoryBackFillWidth_L1,6.5
+CategoryBackFillColor,A9A9A9
+CategoryOutsideMargin_L1,0.5
+CategoryMarginBelow_L1,0.25
+
+// subcategory header (Level 2 category)
+CategoryFontSize_L2,12.0
+CategoryLeading_L2,14.4
+CategoryTextColor_L2,DF2A25
+CategoryContinuedText_L2, - continued
+CategoryContinuedTextFontSize_L2,9.5
+CategoryContinuedTextColor_L2,DF2A25
+CategoryMarginAbove_L2,0.25
+
+// subcategory header (Level 3 category)
+CategoryFontSize_L3,10.0
+CategoryLeading_L3,14.4
+CategoryTextColor_L3,000000
+CategoryContinuedText_L3, - continued
+CategoryContinuedTextFontSize_L3,7.5
+CategoryContinuedTextColor_L3,000000
+CategoryMarginAbove_L3,0.08
+
+// subcategory header (Level 4 category)
+CategoryFontSize_L4,9.0
+CategoryLeading_L4,14.4
+CategoryTextColor_L4,A9A9A9
+CategoryContinuedText_L4, - continued
+CategoryContinuedTextFontSize_L4,6.5
+CategoryContinuedTextColor_L4,A9A9A9
+CategoryMarginAbove_L4,0.08
+```
+# Parameter definitions
+
+#### LType
+The options are:
+* [Generic-A](#generic-a)
+* [Generice-B (in progress)](#generic-b)
+
+#### FontFamily
+Same options as for [product layouts](../wiki/Configuration-of-Primary-Layouts#fontfamily)
+
+#### PageHeaderImageLeft, PageHeaderImageRight
+These appear above the Level 1 headers. Follow the specs for [page headers](https://www.catalog-on-demand.com/private_gallery#size-specs-catalog-headers-footers)
+
+#### Category header (Level 1 category)
+
+##### CategoryFontSize_L1
+something
+
+##### CategoryFontSize_L1
+something
+
+##### CategoryFontSize_L1
+something
+
+##### CategoryFontSize_L1
+something
