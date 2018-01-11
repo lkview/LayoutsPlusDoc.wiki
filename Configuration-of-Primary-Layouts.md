@@ -6,7 +6,7 @@ The Primary Layouts available so far are:
 [NameWrapAroundImage](#namewraparoundimage)  
 [NameAndDescWrapAroundImage](#nameanddescwraparoundimage)  
 [NameAboveImageOnLeft](#nameaboveimageonleft)  
-[AdditionalImagesPlusText](#additionalimagesplustext)
+[AdditionalImagesPlusText](#additionalimagesplustext)  
 [None](#none)
 
 ## *ImageAboveName*
