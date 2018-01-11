@@ -1,3 +1,4 @@
+**LayoutsPlus**
 * [Intro to LayoutsPlus](https://github.com/lkview/LayoutsPlusDoc/wiki)  
 * [Primary Layouts](../wiki/Configuration-of-Primary-Layouts)
     * [Image over name](../wiki/Configuration-of-Primary-Layouts#imageabovename)
@@ -15,3 +16,6 @@
     * [Sub-layout "Table-B"](../wiki/Configuration-of-SKU-Price-Sub-layouts#sub-layout-table-b)
     * [_Parameter Definitions_](../wiki/Configuration-of-SKU-Price-Sub-layouts#parameter-definitions-for-all-sub-layouts)
 * [Price Sub-Sub-Layouts](../wiki/Price-Sub-Sub-Layouts)
+
+CategoriesPlus
+* [Intro to CategoriesPlus](https://github.com/lkview/LayoutsPlusDoc/wiki)  
