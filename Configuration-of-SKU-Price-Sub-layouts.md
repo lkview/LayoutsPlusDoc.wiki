@@ -26,7 +26,7 @@ You need these parameters in your csv:
     PriceFontSize,9
     Currency,$
     SpaceCurrency,false
-    PriceFormat,#,###.##
+    PriceFormat,"#,###.##"
     PriceColor,FF0000
     TextBeforeItemNum,Part #
     StyleItemNumber,bold
