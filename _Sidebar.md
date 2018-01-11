@@ -18,4 +18,4 @@
 * [Price Sub-Sub-Layouts](../wiki/Price-Sub-Sub-Layouts)
 
 CategoriesPlus
-* [Intro to CategoriesPlus](https://github.com/lkview/LayoutsPlusDoc/wiki)  
+* [Intro to CategoriesPlus](../wiki/CategoriesPlus-Intro)  
