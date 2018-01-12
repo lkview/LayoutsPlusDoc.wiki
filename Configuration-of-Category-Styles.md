@@ -3,12 +3,14 @@ The following are the "Category Styles", which refer to the general look of each
 Within each Category Style, there is the ability to tweak the appearance of each level.
 
 The Category Styles available so far are:
-- [General-A (based on _safetyskills_)](#general-a)
+- [Generic-A](#general-a) (based on _safetyskills_)
 
 The Category Styles in progress are:  
-- [General-B (based on _3mib_)](#general-b)
+- [Generic-B](#general-b) (based on _3mib_)
 
-## General-A (based on _safetyskills_)
+## Generic-A
+(based on _safetyskills_)
+
 This Category Style offers the following features:
 - Overall
   - Font family selection (same choices as for LayoutsPlus)
@@ -33,10 +35,10 @@ This Category Style offers the following features:
   - Continued text font size
   - Continued text color
 
-**General-A Category Style**
+**Generic-A Category Style**
 <img src="http://app.catalog-on-demand.com/images/layoutsplus-images/general-a-example.PNG" width="600">
 
-In order to support all four levels of the General-A category style, the categories.csv file must contain all of the parameter labels shown in this sample csv. The values (to the right of the comma) are the defaults.
+In order to support all four levels of the Generic-A category style, the categories.csv file must contain all of the parameter labels shown in this sample csv. The values (to the right of the comma) are the defaults.
 ```
 LType,Generic-A
 FontFamily,HelveticaNeue
@@ -98,13 +100,49 @@ These appear above the Level 1 headers. Follow the specs for [page headers](http
 #### Category header (Level 1 category)
 
 ##### CategoryFontSize_L1
+The font size of the category name in points. This can be a decimal number. (Default is 14)
+
+##### CategoryLeading_L1
+The leading of the product description in points. This can be a decimal number. (Default is 12.0)
+
+##### CategoryTextColor_L1
+Hex color of the category name. (Default is FFFFFF)
+
+##### CategoryBackFillHeight_L1
+This is the height of the fill behind the category name, in inches. (Default is 0.25)
+
+##### CategoryBackFillWidth_L1
+This is the width of the fill behind the category name, in inches. (Default is 6.5)
+
+##### CategoryBackFillColor_L1  ... need to fix this in js and init
+Hex color of the fill behind the category name. (Default is A9A9A9)
+
+##### CategoryOutsideMargin_L1
+The outside margin of the category name, in inches. This is the distance from the category name to the outside edge of the page (right side of page for right-facing pages; left side of the page for left-facing pages).
+
+##### CategoryMarginBelow_L1
+The vertical space between the category name and the start of the product information.
+
+
+#### Subcategory headers (Levels 2-4)
+
+##### CategoryFontSize_L2
 something
 
-##### CategoryFontSize_L1
+##### CategoryLeading_L2
 something
 
-##### CategoryFontSize_L1
+##### CategoryTextColor_L2
 something
 
-##### CategoryFontSize_L1
+##### CategoryContinuedText_L2
+something
+
+##### CategoryContinuedTextFontSize_L2
+something
+
+##### CategoryContinuedTextColor_L2
+something
+
+##### CategoryMarginAbove_L2
 something
