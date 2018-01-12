@@ -114,7 +114,7 @@ This is the height of the fill behind the category name, in inches. (Default is 
 ##### CategoryBackFillWidth_L1
 This is the width of the fill behind the category name, in inches. (Default is 6.5)
 
-##### CategoryBackFillColor_L1  ... need to fix this in js and init
+##### CategoryBackFillColor_L1
 Hex color of the fill behind the category name. (Default is A9A9A9)
 
 ##### CategoryOutsideMargin_L1
