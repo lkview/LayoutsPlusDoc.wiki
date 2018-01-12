@@ -103,7 +103,7 @@ These appear above the Level 1 headers. Follow the specs for [page headers](http
 The font size of the category name in points. This can be a decimal number. (Default is 14)
 
 ##### CategoryLeading_L1
-The leading of the product description in points. This can be a decimal number. (Default is 12.0)
+The leading of the category name in points. This can be a decimal number. (Default is 12.0)
 
 ##### CategoryTextColor_L1
 Hex color of the category name. (Default is FFFFFF)
@@ -125,24 +125,25 @@ The vertical space between the category name and the start of the product inform
 
 
 #### Subcategory headers (Levels 2-4)
+The Lx in each parameter name should be replaced by L2, L3, or L4, depending on the subcategory level that you are specifying. The defaults can be seen in the sample csv above.
 
-##### CategoryFontSize_L2
-something
+##### CategoryFontSize_Lx
+The font size of the subcategory name in points. This can be a decimal number.
 
-##### CategoryLeading_L2
-something
+##### CategoryLeading_Lx
+The leading of the subcategory name in points. This can be a decimal number.
 
-##### CategoryTextColor_L2
-something
+##### CategoryTextColor_Lx
+Hex color of the subcategory name.
 
-##### CategoryContinuedText_L2
-something
+##### CategoryContinuedText_Lx
+This is the text that appears after the subcategory name, when that subcategory breaks to the next column or page (e.g., _...continued_)
 
-##### CategoryContinuedTextFontSize_L2
-something
+##### CategoryContinuedTextFontSize_Lx
+The font size of the continued text in points. This can be a decimal number.
 
-##### CategoryContinuedTextColor_L2
-something
+##### CategoryContinuedTextColor_Lx
+Hex color of the continued text.
 
-##### CategoryMarginAbove_L2
-something
+##### CategoryMarginAbove_Lx
+The vertical space preceding the subcategory name.
