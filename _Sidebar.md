@@ -21,3 +21,4 @@ CategoriesPlus
 * [Intro to CategoriesPlus](../wiki/CategoriesPlus-Intro)
   * [Category Styles](../wiki/Configuration-of-Category-Styles)
     * [Style "Generic-A"](../wiki/Configuration-of-Category-Styles#generic-a)
+    * [Style "Generic-B"](../wiki/Configuration-of-Category-Styles#generic-b)
