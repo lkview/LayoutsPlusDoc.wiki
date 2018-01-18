@@ -20,6 +20,7 @@ Options:
 You need these parameters in your csv:
 
     SKU_LType,A
+    SKUPriceLRMg,0
     SKUWidth,0.8
     PriceWidth,0.8
     SKUFontSize,9
@@ -137,6 +138,9 @@ The width of the box containing the SKU number, in inches. The SKU number is lef
 
 #### PriceWidth
 The width of the box containing the price, in inches. The price is right-aligned. (Default is 0.8) (This applies to stand-alone prices only - not prices in tables.)
+
+#### SKUPriceLRMg
+The margin on both the left and right side, in inches. (Default is 0.1)
 
 #### SKUFontSize
 Font size of the SKU number. (Default is 9) (This applies to stand-alone prices only - not prices in tables.)
