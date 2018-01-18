@@ -81,6 +81,40 @@ In order to support this layout, the variable.csv file must contain all of the p
     MaxDescHeight,1.0
 
 
+## *NameAndDescWrapAroundImage_v2*
+**IMPORTANT: This should work with mfr logo, but has not yet been tested with mfr logo!**
+
+This layout displays:
+* Manufacturer logo, product name, and description
+* Manufacturer logo appears above the product name on the left if the manufacturer name exists for that product
+* Product name and and description are wrapped around the product image
+* Any of the sub-layouts will appear below the description
+
+**Example #1: _Name and description wrap Around image_ with _Table-A_ sub-layout**
+<img src="http://app.catalog-on-demand.com/images/layoutsplus/NameAndDescWrapAroundImage-table.PNG" width="600">
+
+In order to support this layout, the variable.csv file must contain all of the parameter labels shown below. The values (to the right of the comma) are example values.
+
+    ImageDesc_LType,NameAndDescWrapAroundImage_v2
+    FontFamily,HelveticaNeue
+    StyleProdName,none
+    MaxImageHeight,0.5
+    MaxImageWidth,1.4
+    NameFontSize,9
+    NameLeading,10.8
+    DescFontSize,9
+    DescLeading,10.8
+
+Advanced settings (if left out of the csv, you'll be ok ... the defaults will kick in)
+
+    MaxDescHeight,1.3
+    FixedProdStuffHeight,1.4
+    RuleAboveName,1.0
+    PointsAfterName,5
+    NameLRMg,0.1
+    MaxMfrLogoHeight,0.5
+
+
 ## *NameAboveImageOnLeft*
 
 This layout displays:
@@ -186,6 +220,9 @@ This is the maximum height of the images in inches. It is also the height of the
 #### MaxImageWidth
 This is the maximum width of the product image in inches. (Default is 1.4)
 
+#### MaxMfrLogoHeight
+This is the maximum height of the manufacturer logo in inches. If left out of the csv (or if set to false) the manufacturer logo is suppressed. This parameter applies only if there is a manufacturer logo. If no logo, it does nothing.
+
 #### MaxNameHeight
 This is the maximum height of the product name in inches. If the text wraps beyond this height, it will be truncated with the ellipsis (...). (Default is 0.45)
 
@@ -197,6 +234,12 @@ The font size of the product name in points. This can be a decimal number. (Defa
 
 #### NameLeading
 The leading of the product name in points. This can be a decimal number. (Default is 10.8)
+
+#### RuleAboveName
+This is the weight of the horizontal rule appearing above the product layout in points. A typical value is 1.0. If set to 0, or if left out of the csv, no horizontal rule will appear.
+
+#### PointsAfterName
+This is the space between the product name and the description in points.  
 
 #### ImageDesc_LType
 The value must be set to _NameWrapAroundImage_
@@ -214,7 +257,11 @@ Font size of the description in points. This can be a decimal number. (Default i
 The leading of the product description in points. This can be a decimal number. (Default is 10.8)
 
 #### MaxDescHeight
-This is the maximum height of the product description in inches. If the text wraps beyond this height, it will be truncated with the ellipsis (...). (Default is 2.0). *Special note:* A value of *NoMax* disables truncation.
+This is the maximum height of the product description in inches. If the text wraps beyond this height, it will be truncated with the ellipsis (...).  
+Note: If this parameter is not included in the csv, truncation is disabled.
+
+#### FixedProdStuffHeight
+Use this parameter if you want a fixed height given to everything above the SKU info (all product elements). If this parameter is not included in the csv, there is no fixed height.
 
 #### ReplacementsDesc
 This allows text replacements in the product description. There is one row for each "find" and "replace" pair. Rows are separated by #$$#. The properties are separated by #$#. Here is an example:
