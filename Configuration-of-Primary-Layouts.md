@@ -5,6 +5,7 @@ The Primary Layouts available so far are:
 [ImageAboveName](#imageabovename)  
 [NameWrapAroundImage](#namewraparoundimage)  
 [NameAndDescWrapAroundImage](#nameanddescwraparoundimage)  
+[NameAndDescWrapAroundImage_v2](#nameanddescwraparoundimage_v2)  
 [NameAboveImageOnLeft](#nameaboveimageonleft)  
 [AdditionalImagesPlusText](#additionalimagesplustext)  
 [None](#none)
@@ -82,7 +83,7 @@ In order to support this layout, the variable.csv file must contain all of the p
 
 
 ## *NameAndDescWrapAroundImage_v2*
-**IMPORTANT: This should work with mfr logo, but has not yet been tested with mfr logo!**
+**IMPORTANT: This has not yet been tested with mfr logo!**
 
 This layout displays:
 * Manufacturer logo, product name, and description

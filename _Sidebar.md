@@ -4,6 +4,7 @@
     * [Image over name](../wiki/Configuration-of-Primary-Layouts#imageabovename)
     * [Name wrap around image](../wiki/Configuration-of-Primary-Layouts#namewraparoundimage)
     * [Name and description wrap around image](../wiki/Configuration-of-Primary-Layouts#nameanddescwraparoundimage)
+    * [Name and description wrap around image_v2](../wiki/Configuration-of-Primary-Layouts#nameanddescwraparoundimage_v2)
     * [Name above image on left](../wiki/Configuration-of-Primary-Layouts#nameaboveimageonleft)
     * [None](../wiki/Configuration-of-Primary-Layouts#none)
     * [_Parameter Definitions_](../wiki/Configuration-of-Primary-Layouts#parameter-definitions)
